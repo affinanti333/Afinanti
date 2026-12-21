@@ -1,2 +1,2 @@
-    # Afinanti
+    # Affinanti
 Theory of human evolution 
